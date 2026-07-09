@@ -1,0 +1,110 @@
+body{
+    background-color:red;
+    
+}
+
+h1{
+   color: yellow;
+   text-align: center;
+   text-transform: uppercase;
+
+}
+.share -tech-regular{
+    font-family: "share tech",sans-serif;
+    font-weight: 200;
+    font-style: normal;
+
+}
+.space-grotest-new{
+    font-family: "space grotestk",sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+.navbar{
+    background-color: yellow;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    box-shadow: 0 2px 6px green(red, green, blue);
+    border-radius: 12px;
+
+}
+.nav-links a {
+    margin left: 25px;
+    color: rgb(red, green, blue);
+    font-weight: 200;
+    text-decoration: none;
+
+}
+.name{
+    font-weight: 600;
+    color: black;
+    text-decoration: none;
+}
+.hero{
+    text-align: center;
+    padding: 60px 10px;
+
+}
+.avatar{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+}
+
+
+.btn{
+    background-color:yellow ;
+    color: blue;
+    padding: 12px 25px;
+    border-radius: 100px;
+    text-decoration: none;
+    font-weight: 1000;
+    transition: background color 0.3s case;
+}
+.about{
+    text-align:center;
+    padding: 60px 20px;
+}
+.card-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+    max-width: 900;
+    margin: 0 auto;
+}
+.card{
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(rgb(66, 4, 4), green, blue, alpha);
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+.card:hover{
+    transform: translateY(-5px);
+}
+.works{
+    padding: 20px 20px 60px 20px;
+
+}
+.card-body{
+    padding: 30px;
+}
+.tags span{
+    display: inline-block;
+    background-color: blue;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+.card img{
+    height: 200px;
+    width: 100%;
+    border-radius: 5%;
+    object-fit: cover;
+}
